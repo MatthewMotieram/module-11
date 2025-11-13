@@ -1,0 +1,36 @@
+Key Concepts:
+
+Functional Programming Paradigm: Emphasizes immutability, pure functions, and declarative style over imperative programming.
+Lambdas and Functional Interfaces:
+Lambda expressions provide a concise way to represent anonymous functions.
+Functional interfaces (interfaces with a single abstract method) are the target types for lambdas.
+Method References:
+Shorthand for lambdas that call existing methods
+Enables processing collections in a functional style.
+Supports operations like filter, map, reduce, collect, and more.
+Streams can be sequential or parallel for concurrent processing.
+Intermediate vs Terminal Operations:
+Intermediate operations (e.g., map, filter) return a new stream and are lazy.
+Terminal operations (e.g., forEach, collect) trigger the processing.
+Creating Streams:
+From collections (collection.stream()), arrays, or generating infinite streams.
+Parallel Streams:
+Easily convert sequential streams to parallel streams for performance gains.
+Immutability and Side Effects:
+Functional programming encourages avoiding side effects for safer, more predictable code.
+Use Cases:
+Data transformation pipelines, filtering, aggregation, and parallel processing.
+Java: Lambdas and Streams 
+Core Topics:
+Introduction to Lambdas:
+Syntax and usage of lambda expressions.
+Capturing variables and effectively final variables.
+Functional Interfaces in Java:
+Common interfaces like Predicate<T>, Function<T,R>, Consumer<T>, and Supplier<T>.
+Streams Fundamentals:
+Creating streams from collections and arrays.
+Stream operations: filter, map, distinct, sorted, limit, skip.
+Collecting Results:
+Using Collectors to gather stream results into lists, sets, maps, or strings.
+Reduction Operations:
+Using reduce to combine stream elements into a single result.
